@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Im</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      padding: 40px;
+      background: #222;
+    }
+    h1 {
+      font-size: 40px;
+    }
+    p {
+      font-size: 18px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #00ffcc;
+      color: #000;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      background: #222;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Mirë se vini</h1>
+  <p>Kjo është faqja ime falas</p>
+  <a href="#" class="btn">Kontakt</a>
+</header>
+
+<section>
+  <h2>Rreth meje</h2>
+  <p>Shkruaj këtu për veten ose biznesin tënd.</p>
+</section>
+
+<footer>
+  <p>© 2026 - Website falas</p>
+</footer>
+
+</body>
+</html>
